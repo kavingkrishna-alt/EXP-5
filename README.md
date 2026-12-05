@@ -78,6 +78,9 @@ In this experiment:
 6. Plot the graph between load resistance and output voltage.
 
 ## CIRCUIT DIAGRAMS
+<img width="1600" height="628" alt="image" src="https://github.com/user-attachments/assets/bc44d1be-3283-4be4-b590-e0e6bbab3ed2" />
+<img width="1600" height="893" alt="image" src="https://github.com/user-attachments/assets/87ad1876-7076-44ad-9ef5-eb6acff42793" />
+
 
 ### LINE REGULATION CIRCUIT
 
